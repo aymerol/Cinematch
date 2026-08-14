@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CinéMatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CinéMatch</h1>
+  <input id="champRecherche" type="text" placeholder="Rechercher un film...">
+</header>
+
+<section id="sectionFavoris">
+  <h2>Mes Favoris</h2>
+  <div id="grilleFavoris" class="grille"></div>
+</section>
+
+<main>
+  <div id="chargement">Chargement...</div>
+  <div id="erreur"></div>
+  <div id="grilleFilms" class="grille"></div>
+</main>
+
+<div id="modale" class="masque">
+  <div id="contenuModale">
+    <span id="fermerModale">&times;</span>
+    <img id="posterModale" src="" alt="">
+    <h2 id="titreModale"></h2>
+    <p id="genresModale"></p>
+    <p id="synopsisModale"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
